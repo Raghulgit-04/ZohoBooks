@@ -7,7 +7,7 @@ import org.springframework.web.bind.annotation.*;
 
 import com.reconciliation_api.DTO.ReconRequest;
 import com.reconciliation_api.DTO.ReconResponse;
-import com.reconciliation_api.DTO.skuResponse;
+import com.reconciliation_api.DTO.SkuResponse;
 import com.reconciliation_api.entity.ReconciliationData;
 import com.reconciliation_api.entity.Warehouse;
 import com.reconciliation_api.service.ReconciliationService;
@@ -41,7 +41,7 @@ public class ReconciliationController {
     }
     
     @GetMapping("/allSKU")
-    public List<skuResponse> getAllSKU() {
+    public List<SkuResponse> getAllSKU() {
         return reconciliationService.getAllSKU();
     }
 

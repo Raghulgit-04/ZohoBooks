@@ -13,6 +13,8 @@ public class ReconResponse {
     private Integer magentoTransferOut;
     private Integer magentoAdj;
     private Integer magentoClosing;
+    private String warehouseName;
+
 
     private Integer zohoOpening;
     private Integer zohoInward;

@@ -8,7 +8,7 @@ import org.springframework.data.jpa.repository.Query;
 import org.springframework.data.repository.query.Param;
 import org.springframework.stereotype.Repository;
 
-import com.reconciliation_api.DTO.skuResponse;
+import com.reconciliation_api.DTO.SkuResponse;
 import com.reconciliation_api.entity.ZohobooksData;
 
 @Repository
@@ -40,5 +40,5 @@ public interface ZohoRepository extends JpaRepository<ZohobooksData, Long> {
                 FROM Zohobooks_stock_item_transaction
                 WHERE sku IS NOT NULL
             """, nativeQuery = true)
-    List<skuResponse> getAllSKU();
+    List<SkuResponse> getAllSKU();
 }
